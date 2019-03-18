@@ -114,9 +114,9 @@ Conceptually, this works like a `PATCH` method
 
 ```json
 {
-	"email": "apal@example.com",
-	"password": "123456",
-	"name": "Apal"
+    "email": "apal@example.com",
+    "password": "123456",
+    "name": "Apal"
 }
 ```
 
