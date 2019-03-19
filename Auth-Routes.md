@@ -72,7 +72,7 @@ POST /auth/login
 
 ## Forgot Password
 ```
-POST /forgot
+POST /auth/forgot
 ```
 
 * Required Roles: `None`
